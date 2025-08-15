@@ -1,0 +1,6 @@
+*.pyc
+trained_models
+data
+runs
+.ipynb_checkpoints
+*.pth

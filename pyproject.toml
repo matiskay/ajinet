@@ -1,0 +1,40 @@
+[project]
+name = "ajinet"
+version = "0.1.0"
+description = "Peruvian Food Classification using Deep Learning"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "torch>=2.0.0",
+    "torchvision>=0.15.0",
+    "torchsummary>=1.5.1",
+    "scikit-learn>=1.3.0",
+    "numpy>=1.24.0",
+    "matplotlib>=3.7.0",
+    "Pillow>=10.0.0",
+    "typer>=0.9.0",
+    "fiftyone>=0.20.0",
+    "tensorboard==2.19.0"
+]
+
+[project.optional-dependencies]
+dev = [
+    "jupyter>=1.0.0",
+    "ipykernel>=6.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
+include = [
+    "main.py",
+    "README.md",
+    "requirements.txt",
+    "data/**/*",
+]
